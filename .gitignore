@@ -1,0 +1,40 @@
+# Xcode
+*.xcodeproj
+*.xcworkspace
+*.xcuserstate
+*.xcuserdatad
+xcuserdata/
+*.xcbkptlist
+*.plist
+!project.yml
+
+# Build
+build/
+DerivedData/
+*.dSYM/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Swift Package Manager
+.swiftpm/
+Packages/
+*.xcodeproj
+
+# IDE
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.pgki
+*.pbxuser
+!default.pbxuser
+
+# Logs
+*.log
+*.xcactivitylog
+
+# Configs locales
+UserInterfaceState.xcuserstate
